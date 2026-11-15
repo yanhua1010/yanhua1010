@@ -1,6 +1,6 @@
 ### Hi, I'm Yanhua 👋
 
-Indie developer in Chengdu, China. I used to be a Java backend engineer; now I
+Indie developer in China. I used to be a Java backend engineer; now I
 build small, focused web tools for people around the world, and write in
 public about AI agents and running indie products.
 
@@ -8,7 +8,7 @@ The tools all follow the same idea: solve one job well, run it in the browser
 where possible, and keep the free version actually useful. Most of them are
 built on TanStack Start and Cloudflare Workers.
 
-你好，我是彦华，成都的独立开发者。以前写 Java 后端，现在做面向海外用户的小工具，
+你好，我是彦华，独立开发者。以前写 Java 后端，现在做面向海外用户的小工具，
 也写 AI Agent 和独立开发的实践记录。
 
 #### Products
