@@ -16,6 +16,7 @@ built on TanStack Start and Cloudflare Workers.
 | | What it does |
 |---|---|
 | [STL Splitter](https://stlsplitter.com) | Cut large STL and 3MF models into pieces that fit your 3D printer's bed, with interlocking pegs. Also repair, convert and lithophane tools. Free, runs in the browser, no upload. |
+| [to3dmodel](https://to3dmodel.com) | Turn a photo or drawing into a 3D model and download it as GLB, STL, OBJ or USDZ. Pick from several AI models, including Hunyuan 3D, Meshy, Tripo and Trellis. First model free, no signup. Also a free GLB viewer and converter that runs in the browser. |
 | [ReelToScript](https://reeltoscript.com) | Paste a TikTok, Instagram Reel, YouTube or X video link and get its transcript with timestamps. |
 | [MakeMyEstimate](https://makemyestimate.com) | Make a PDF estimate or receipt in two minutes. Free, no account, templates for 17 trades. |
 | [ToyboxWraps](https://toyboxwraps.com) | Free Tesla Paint Shop wraps with 3D previews, plus custom lock sounds. |
